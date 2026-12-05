@@ -1,0 +1,5 @@
+# Per-account Chrome profiles (logged-in sessions), logs, screenshots: stay on this PC
+profiles/
+debug/
+*.log
+*.pdb
